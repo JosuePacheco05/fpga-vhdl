@@ -1,11 +1,5 @@
------------------------------------------------------------------
--- PROYECTO: Computadora de Automóvil en FPGA
--- SUBSISTEMA 2: Monitoreo de Cinturones de Seguridad
--- Tarjeta: Boolean Board (Spartan-7 XC7S50)
---
--- SALIDA buzzer_f2 ahora es señal de ALERTA (no tono PWM)
--- El tono lo genera buzzer_concatenador.vhd
------------------------------------------------------------------
+-- Subsistema 2: monitoreo de los cinturones de seguridad
+-- buzzer_f2 es solo la señal de alerta; el tono lo saca la máquina de estados de proyecto_top.vhd
 
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;

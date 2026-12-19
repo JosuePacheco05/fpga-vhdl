@@ -1,15 +1,8 @@
------------------------------------------------------------------
--- PROYECTO: Computadora de Automóvil en FPGA
--- ARCHIVO:  proyecto_top.vhd
--- Tarjeta: Boolean Board (Spartan-7 XC7S50)
+-- Computadora de automóvil en FPGA: top que junta los subsistemas
+-- Boolean Board (Spartan-7 XC7S50)
 --
--- SUBSISTEMAS:
---   [x] Sub1  - Monitoreo de las cuatro puertas
---   [x] Sub2  - Monitoreo de cinturones de seguridad
---   [x] Sub3  - Monitoreo de cajuela
---   [x] Buzzer concatenador integrado
---   [ ] Sub4  - Activación de seguros de puertas (pendiente)
------------------------------------------------------------------
+-- Ya están: puertas (sub1), cinturones (sub2), cajuela (sub3) y el buzzer que los junta.
+-- Falta: sub4, activar los seguros de las puertas.
 
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
